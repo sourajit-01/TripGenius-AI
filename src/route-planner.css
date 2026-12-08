@@ -1,0 +1,26 @@
+.route-toolbar { display:flex; gap:.75rem; flex-wrap:wrap; align-items:center; justify-content:space-between }
+.route-fields, .route-overview, .compare-card { display:grid; gap:.8rem }
+.route-details { padding:.75rem 0 }
+.route-details summary { cursor:pointer; font-weight:700 }
+.route-details p { margin:.6rem 0 }
+.route-stop { position:relative; min-width:0; margin:0; padding:.8rem; border:1px solid var(--line); border-radius:12px; }
+.route-stop legend { padding:0 .35rem; font-weight:700 }
+.route-stop .route-remove { position:absolute; right:.5rem; top:-.6rem; transform:translateY(-50%) }
+.route-leg-label, .route-legs li { display:flex; align-items:flex-start; gap:.45rem; margin:.65rem 0 }
+.route-legs li svg { flex-shrink:0; margin-top:.2rem }
+.route-overview { margin:1.2rem 0 }
+.route-cities, .route-legs { list-style:none; padding:0; margin:0 }
+.route-cities { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 10rem),1fr)); gap:.6rem }
+.route-cities li { display:grid; gap:.25rem; padding:.65rem; border:1px solid var(--line); border-radius:10px }
+.route-cities li, .route-legs li, .compare-card { overflow-wrap:anywhere }
+.route-cities li span, .route-day-city { font-size:.82rem; display:block; opacity:.8 }
+.compare-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:.6rem }
+.compare-card dl { margin:0; display:grid; gap:.4rem }
+.compare-card dl div { padding:.5rem 0; border-top:1px solid var(--line) }
+.compare-card dt { font-size:.83rem; opacity:.8 }
+.compare-card dd { margin:0; font-weight:750 }
+.compare-card dd small { display:block; font-weight:400 }
+.compare-card .button { justify-self:start; white-space:normal }
+@media (max-width:420px) { .compare-grid { grid-template-columns:minmax(0,1fr) } }
+
+.itinerary-page .section-heading h1, .itinerary-page .day-head strong { overflow-wrap:anywhere; min-width:0 }
